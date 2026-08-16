@@ -1,0 +1,16 @@
+# Lokalna konfiguracija
+.env
+.env.*
+!.env.example
+
+# Editor i OS datoteke
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logovi i lokalni podaci
+*.log
+*.tmp
+data/
