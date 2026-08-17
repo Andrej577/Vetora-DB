@@ -104,22 +104,22 @@ INSERT INTO vrste_ljubimaca (naziv, kod, slika)
 VALUES (
         'Pas',
         'pas',
-        '/assets/images/vrste-zivotinja/pas.svg'
+        '/assets/images/vrste_zivotinja/pas.svg'
     ),
     (
         'Macka',
         'macka',
-        '/assets/images/vrste-zivotinja/macka.svg'
+        '/assets/images/vrste_zivotinja/macka.svg'
     ),
     (
         'Riba',
         'riba',
-        '/assets/images/vrste-zivotinja/riba.svg'
+        '/assets/images/vrste_zivotinja/riba.svg'
     ),
     (
         'Zec',
         'zec',
-        '/assets/images/vrste-zivotinja/zec.svg'
+        '/assets/images/vrste_zivotinja/zec.svg'
     );
 
 INSERT INTO ljubimci (
